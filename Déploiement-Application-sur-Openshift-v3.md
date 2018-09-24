@@ -31,8 +31,7 @@ Dans `Applications \ Services`, créer un nouveau service du type "Service" qui 
         name: "external-mongodb-service"
       spec:
         ports:
-          -
-            name: "mongodb"
+          - name: "mongodb"
             protocol: "TCP"
             port: <port de la BDD Mongo>
             targetPort: <port de la BDD Mongo>
@@ -61,7 +60,7 @@ Le résultat est le suivant :
 Le service est créé avec : 
 
 - le host interne : 172.30.34.xxx
-- le port interne : <port de la BDD Mongo>
+- le port interne : < port de la BDD Mongo >
 
 ## Déploiement de l'application
 
