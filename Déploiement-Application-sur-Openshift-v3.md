@@ -64,6 +64,21 @@ Le service est créé avec :
 
 ## Déploiement de l'application
 
+### Création de la configuration
+
+Dans `Resources / Config Map ` -> ` create a Config Map `
+
+Avec les paramètres suivants : 
+
+     - name : mongo-db-config
+
+     - key = value : 
+            * MONGODB_CONFIG_DB = <nom de la BDD>
+            * MONGODB_CONFIG_HOST = 172.30.34.xxx << IP du cluster défini dans le service external-mongodb-service
+            * MONGODB_CONFIG_PORT = <port de la BDD Mongo>
+            * MONGODB_CONFIG_USERNAME = <login de la BDD>
+            * MONGODB_CONFIG_PWD = <mot de passe de la BDD>
+
 ### Instanciation du conteneur 
 
 Dans `Browse Catalog / Deploy Image`
@@ -74,12 +89,8 @@ Avec les paramètres suivants :
 
      - name : Nom de l'application
 
-     - environnement variables : 
-            * MONGODB_CONFIG_DB = <nom de la BDD>
-            * MONGODB_CONFIG_HOST = 172.30.34.xxx << IP du cluster défini dans le service external-mongodb-service
-            * MONGODB_CONFIG_PORT = <port de la BDD Mongo>
-            * MONGODB_CONFIG_USERNAME = <login de la BDD>
-            * MONGODB_CONFIG_PWD = <mot de passe de la BDD>
+     - environnement From : 
+            * Config Map/Secret : mongo-db-config
 
      - labels : 
             * env : rec
@@ -90,18 +101,14 @@ Avec les paramètres suivants :
 
 Dans `Application / Deployments / edit ressources limit`
 
-     - core : 
-          * Request : 1 CPU
-          * Limit   : 2 CPU
-     - RAM : 
-          * Request : 1 Gib
+     - Memory : 
           * Limit   : 1 Gib
 
 ### Accès depuis l'extérieur
 
 Dans `Application \ Routes` , ajouter une route : 
 
-     - hostname : <laisser vide>
+     - hostname : `api`
      - Path : /
      - Service : <sélectionner le service rec>
      - Target port : 8080 -> 8080
