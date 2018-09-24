@@ -7,9 +7,15 @@ Cette page présente les étapes permettant de déployer l'application sous la p
 
 ## Schéma
 
-L'infrastructure est présenté de la manière suivante : 
+L'infrastructure est déployée de la manière suivante : 
 
 ![](https://raw.githubusercontent.com/wiki/vzwingma/gestion-budget/img/deploiement.png)
+
+- L'utilisateur se connecte via Internet au module [IHM](https://github.com/vzwingma/gestion-budget-ihm) par sa route exposée sur Internet
+- Le module IHM, utilise un service-endpoint pour accéder à la ressource [Services](https://github.com/vzwingma/gestion-budget-service) qui expose l'ensemble des API nécessaires aux traitements métier.
+- Le module Services expose les [API](https://prod-gestion-budget.1d35.starter-us-east-1.openshiftapps.com/budget/swagger-ui.html#) nécessaires au module IHM, au travers d'une route. Il est connecté à la base de données Mongo pour persister les données par un service-endpoint
+- La base de données Mongo est exposée par le service SaaS [MLab](https://mlab.com/databases/)
+
 
 ## Paramétrage du service vers les ressources externes
 
