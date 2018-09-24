@@ -63,7 +63,7 @@ Le service est créé avec :
 
 Dans `Browse Catalog / Deploy Image`
 
- Image Name : [vzwingmann/gestion_budget:tag](https://hub.docker.com/r/vzwingmann/gestion_budget/)
+ Image Name : [vzwingmann/gestion_budget_services:tag](https://hub.docker.com/r/vzwingmann/gestion_budget_services/)
 
 Avec les paramètres suivants : 
 
@@ -79,6 +79,7 @@ Avec les paramètres suivants :
      - labels : 
             * env : rec
             * app : gestion-budget
+            * module : services
 
 ### Configuration des ressources
 
