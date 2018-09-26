@@ -102,7 +102,7 @@ Avec les paramètres suivants :
 Dans `Application / Deployments / edit ressources limit`
 
      - Memory : 
-          * Limit   : 1 Gib
+            * Limit   : 1 Gib
 
 ### Accès depuis l'extérieur
 
