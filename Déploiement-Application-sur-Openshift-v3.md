@@ -55,7 +55,7 @@ puis ajouter un service de type "Endpoint" pour accéder à la BDD
 
 Le résultat est le suivant : 
 
-![external Service](https://github.com/vzwingma/gestion-budget/wiki/img/externalService.PNG)
+![external Service](https://github.com/vzwingma/gestion-budget/wiki/img/externalServiceMongo.PNG)
 
 Le service est créé avec : 
 
