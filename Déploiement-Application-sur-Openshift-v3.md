@@ -61,6 +61,7 @@ Le service est créé avec :
 
 - le host interne : 172.30.34.xxx
 - le port interne : < port de la BDD Mongo >
+- le hostname du service : external-mongodb-rec-service.budget-services-rec.svc
 
 ## Déploiement de l'application
 
@@ -74,7 +75,7 @@ Avec les paramètres suivants :
 
      - key = value : 
             * MONGODB_CONFIG_DB = <nom de la BDD>
-            * MONGODB_CONFIG_HOST = 172.30.34.xxx << IP du cluster défini dans le service external-mongodb-service
+            * MONGODB_CONFIG_HOST = external-mongodb-rec-service.budget-services-rec.svc
             * MONGODB_CONFIG_PORT = <port de la BDD Mongo>
             * MONGODB_CONFIG_USERNAME = <login de la BDD>
             * MONGODB_CONFIG_PWD = <mot de passe de la BDD>
