@@ -6,7 +6,7 @@ Cette page présente les étapes permettant de déployer l'application sous la p
 4. [Déploiement automatique](D%C3%A9ploiement-Application-sur-Openshift-v3#configuration-du-d%C3%A9ploiement-automatique)
 
 
-> La procédure de publication d'une image docker sur DockerHub se trouve [ici](https://github.com/gestion-budget-communs/wiki/D%C3%A9ploiement-d'une-image-Docker-sur-DockerHub)
+> La procédure de publication d'une image docker sur DockerHub se trouve [ici](https://github.com/vzwingma/gestion-budget-communs/wiki/D%C3%A9ploiement-d'une-image-Docker-sur-DockerHub)
 
 
 ## Schéma
