@@ -1,9 +1,13 @@
-Cette page présente les étapes permettant de déployer l'application sous la plateforme [Openshift v3](https://manage.openshift.com/)
+Cette page présente les étapes permettant de déployer l'application sous la plateforme [Openshift v3](https://manage.openshift.com/) à partir d'une image Docker hébergée sur [DockerHub](https://hub.docker.com/)
 
 1. [Schéma](D%C3%A9ploiement-Application-sur-Openshift-v3/#sch%C3%A9ma)
 2. [Connexions aux ressources externes](D%C3%A9ploiement-Application-sur-Openshift-v3/#param%C3%A9trage-du-service-vers-les-ressources-externes)
 3. [Déploiement de l'application](D%C3%A9ploiement-Application-sur-Openshift-v3#d%C3%A9ploiement-de-lapplication)
 4. [Déploiement automatique](D%C3%A9ploiement-Application-sur-Openshift-v3#configuration-du-d%C3%A9ploiement-automatique)
+
+
+> La procédure de publication d'une image docker sur DockerHub se trouve [ici](https://github.com/gestion-budget-communs/wiki/D%C3%A9ploiement-d'une-image-Docker-sur-DockerHub)
+
 
 ## Schéma
 
