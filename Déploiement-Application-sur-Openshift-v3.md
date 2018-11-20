@@ -67,6 +67,8 @@ Le service est créé avec :
 
 ### Création de la configuration
 
+La configuration associée au conteneur (variables d'environnement) est décrite sous forme de ConfigMap pour les variables non confidentielles et sous forme de Secret pour les variables confidentielles (login/mdp)
+
 Dans `Resources / Config Map ` -> ` create a Config Map `
 
 Avec les paramètres suivants : 
@@ -81,6 +83,8 @@ Avec les paramètres suivants :
             * MONGODB_CONFIG_PWD = <mot de passe de la BDD>
 
 ### Instanciation du conteneur 
+
+Le conteneur est instancié à partir de l'image stockée sur [DockerHub](https://hub.docker.com). La procédure suivante décrit l'import d'une image du registre DockerHub vers le registre privé OpenShift puis son utilisation au sein de pods 
 
 Dans `Browse Catalog / Deploy Image`
 
