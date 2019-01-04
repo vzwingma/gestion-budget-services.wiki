@@ -73,9 +73,9 @@ Le service est créé avec :
 
 La configuration associée au conteneur (variables d'environnement) est décrite sous forme de ConfigMap pour les variables non confidentielles et sous forme de Secret pour les variables confidentielles (login/mdp)
 
-Dans `Resources / Config Map ` -> ` create a Config Map `
+Dans `Resources / Secrets ` -> ` create Secret `
 
-Avec les paramètres suivants : 
+Créer un GenericSecret Avec les paramètres suivants : 
 
      - name : mongo-db-config
 
