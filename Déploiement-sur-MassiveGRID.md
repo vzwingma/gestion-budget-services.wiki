@@ -13,7 +13,7 @@ Cette page présente les étapes permettant de déployer l'application sous la p
 
 L'infrastructure est déployée de la manière suivante : 
 
-![](https://raw.githubusercontent.com/wiki/vzwingma/gestion-budget/img/deploiement.png)
+![](https://raw.githubusercontent.com/wiki/vzwingma/gestion-budget/img/deploiementMassiveGrid.png)
 
 - L'utilisateur se connecte via Internet au module [IHM](https://github.com/vzwingma/gestion-budget-ihm) par sa route exposée sur Internet
 - Le module IHM, utilise un links docker pour accéder à la ressource [Services](https://github.com/vzwingma/gestion-budget-service) qui expose l'ensemble des API nécessaires aux traitements métier.
