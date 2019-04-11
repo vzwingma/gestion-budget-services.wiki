@@ -1,5 +1,3 @@
-# Wiki de l'application de Gestion de budget
-
 ## Modules 
 
 L'application est partagée en 3 parties : 
