@@ -29,7 +29,7 @@ L'infrastructure est déployée de la manière suivante :
 
 ### Création de la configuration
 
-La configuration associée au conteneur (variables d'environnement) est décrite sous forme de variables d'environnement associées au conteneur Docker
+La configuration est décrite sous forme de variables d'environnement associées au conteneur Docker
 
             * MONGODB_CONFIG_DB = <nom de la BDD>
             * MONGODB_CONFIG_HOST = <host ATLAS>
