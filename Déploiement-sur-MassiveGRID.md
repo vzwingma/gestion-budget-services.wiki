@@ -53,6 +53,4 @@ Dans `Topology Environment / Vertical scaling per nodes`
 
 ## Configuration du déploiement automatique
 
-### Déploiement suite à la mise à jour de l'image sur DockerHub
-
-Le déploiement est manuel, en cliquant sur l'icone `Redeploy containers`
+Le déploiement est automatique à partir de la pipeline `TravisCI`
