@@ -32,7 +32,7 @@ L'infrastructure est déployée de la manière suivante :
 La configuration associée au conteneur (variables d'environnement) est décrite sous forme de variables d'environnement associées au conteneur Docker
 
             * MONGODB_CONFIG_DB = <nom de la BDD>
-            * MONGODB_CONFIG_HOST = 
+            * MONGODB_CONFIG_HOST = <host ATLAS>
             * MONGODB_CONFIG_PORT = <port de la BDD Mongo>
             * MONGODB_CONFIG_USERNAME = <login de la BDD>
             * MONGODB_CONFIG_PWD = <mot de passe de la BDD>
