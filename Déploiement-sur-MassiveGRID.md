@@ -1,4 +1,4 @@
-Cette page présente les étapes permettant de déployer l'application sous la plateforme [MassiveGrid](https://app.paas.massivegrid.com/) à partir d'une image Docker hébergée sur [DockerHub](https://hub.docker.com/)
+Cette page présente les étapes permettant de déployer l'application sous la plateforme [MassiveGrid](https://app.paas.massivegrid.com/) à partir d'images Docker hébergée sur [DockerHub](https://hub.docker.com/)
 
 1. [Schéma](D%C3%A9ploiement-Application-sur-Openshift-v3/#sch%C3%A9ma)
 2. [Connexions aux ressources externes](D%C3%A9ploiement-Application-sur-Openshift-v3/#param%C3%A9trage-du-service-vers-les-ressources-externes)
@@ -16,8 +16,14 @@ L'infrastructure est déployée de la manière suivante :
 ![](https://raw.githubusercontent.com/wiki/vzwingma/gestion-budget-communs/img/deploiementMicroservicesMassiveGrid.png)
 
 - L'utilisateur se connecte via Internet au module [IHM](https://github.com/vzwingma/gestion-budget-ihm) par sa route exposée sur Internet
-- Le module IHM, utilise un links docker pour accéder à la ressource [Services](https://github.com/vzwingma/gestion-budget-service) qui expose l'ensemble des API nécessaires aux traitements métier.
-- Le module Services expose les [API](https://prod-gestion-budget.1d35.starter-us-east-1.openshiftapps.com/budget/swagger-ui.html#) nécessaires au module IHM. Il est connecté à la base de données Mongo pour persister les données 
+- Le module IHM, utilise un links docker pour accéder aux microservices [Services](https://github.com/vzwingma/gestion-budget-service) qui exposent l'ensemble des API nécessaires aux traitements métier.
+- Les microServices exposent les API nécessaires au module IHM. Ils sont connectés à leur base de données Mongo pour persister les données dont ils sont reponsables
+     - Utilisateurs : Gère les utilisateurs de l'application
+     - Paramétrages : Gères les paramètres de l'applicaiton
+     - Comptes : Gèrent les comptes bancaires
+     - Opérations : Gèrent les opérations, mois par mois pour chacun des comptes de chacun des utilisateurs
+
+
 - La base de données Mongo est exposée par le service SaaS [MLab](https://mlab.com/databases/)
 
 
