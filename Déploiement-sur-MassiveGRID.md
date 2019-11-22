@@ -43,10 +43,13 @@ Le conteneur est instancié à partir de l'image stockée sur [DockerHub](https:
 
 ### Configuration des ressources
 
-Dans `Application / Deployments / edit ressources limit`
+Dans `Topology Environment / Vertical scaling per nodes`
 
-     - Memory : 
-            * Limit   : 1 Gib
+     - Scaling limit : 
+          - up to 8 cloudlets
+          - up to 1 GBs, 3,2 GHz
+     - Disk limit : 
+          - 5 GB 
 
 ## Configuration du déploiement automatique
 
