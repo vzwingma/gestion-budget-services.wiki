@@ -1,6 +1,6 @@
 Cette page présente les étapes permettant de déployer l'application sous la plateforme [MassiveGrid](https://app.paas.massivegrid.com/) à partir d'images Docker hébergée sur [DockerHub](https://hub.docker.com/)
 
-1. [Schéma](D%C3%A9ploiement-Application-sur-Openshift-v3/#sch%C3%A9ma)
+1. [Schéma](D%C3%A9ploiement-sur-MassiveGRID#sch%C3%A9ma)
 3. [Déploiement de l'application](D%C3%A9ploiement-sur-MassiveGRID#d%C3%A9ploiement-de-lapplication)
 4. [Déploiement automatique](D%C3%A9ploiement-sur-MassiveGRID#configuration-du-d%C3%A9ploiement-automatique)
 
