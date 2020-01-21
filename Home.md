@@ -5,8 +5,10 @@ L'application est partagée en 3 parties :
     - Wiki : [ici](https://github.com/vzwingma/gestion-budget-communs/wiki)
 - [IHM](https://github.com/vzwingma/gestion-budget-ihm)
     - Wiki : [ici](https://github.com/vzwingma/gestion-budget-ihm/wiki)
-- [Services](https://github.com/vzwingma/gestion-budget-services) 
-    - Wiki : [ici](https://github.com/vzwingma/gestion-budget-services/wiki)
+- Services
 
 ## Historique d'architecture
-- [Histoire](https://github.com/vzwingma/gestion-budget-communs/wiki/Histoire)
+- [Evolution de la solution](https://github.com/vzwingma/gestion-budget-communs/wiki/Histoire)
+
+## Installation
+- [Déploiement sur MassiveGrid](../Déploiement-sur-MassiveGRID)
