@@ -31,11 +31,26 @@ L'infrastructure est déployée de la manière suivante :
 
 La configuration est décrite sous forme de variables d'environnement associées au conteneur Docker
 
+#### MongoDB 
+
             * MONGODB_CONFIG_DB = <nom de la BDD>
             * MONGODB_CONFIG_HOST = <host ATLAS>
             * MONGODB_CONFIG_PORT = <port de la BDD Mongo>
             * MONGODB_CONFIG_USERNAME = <login de la BDD>
             * MONGODB_CONFIG_PWD = <mot de passe de la BDD>
+
+#### Token JWT
+
+            * SECURITY_JWT_SECRET = <Secret>
+
+> Le secret permet de signer et de valider les échanges HTTPS authentifiés entre les microservices et avec le module IHM
+
+#### Pour le module Opérations : 
+
+            * APP_CONFIG_URL_PARAMS       = http://apiparams:8080
+            * APP_CONFIG_URL_COMPTES      = http://apicomptes:8080
+
+> les hosts `apiparams`, `apicomptes`  sont des docker-links associés aux conteneurs des micro services
 
 ### Instanciation du conteneur 
 
