@@ -10,5 +10,5 @@ L'application est partagée en 3 parties :
 ## Historique d'architecture
 - [Evolution de la solution](https://github.com/vzwingma/gestion-budget-communs/wiki/Histoire)
 
-## Installation
-- [Déploiement sur MassiveGrid](../Déploiement-sur-MassiveGRID)
+## Conception des microservices
+- [Paramétrages](../Parametrages)
