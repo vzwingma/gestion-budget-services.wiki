@@ -8,7 +8,12 @@ L'application est partagée en 3 parties :
 - Services
 
 ## Historique d'architecture
-- [Evolution de la solution](https://github.com/vzwingma/gestion-budget-communs/wiki/Histoire)
+- [Evolution de la solution](https://github.com/vzwingma/gestion-budget-communs/wiki/Historique-de-l'Architecture)
 
 ## Conception des microservices
-- [Paramétrages](../Parametrages)
+- [Conception Globale](../conception-globale)
+
+- [Paramétrages](../conception-parametrages)
+- [Utilisateurs](../conception-utilisateurs)
+- [Comptes](../conception-comptes)
+- [Opérations](../conception-opérations)
