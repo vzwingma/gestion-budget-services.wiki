@@ -12,8 +12,7 @@ L'application est partagée en 3 parties :
 
 ## Conception des microservices
 - [Conception Globale](conception-globale)
-
-- [Paramétrages](conception-parametrages)
-- [Utilisateurs](conception-utilisateurs)
-- [Comptes](conception-comptes)
-- [Opérations](conception-operations)
+    - [Paramétrages](conception-µS-Parametrages)
+    - [Utilisateurs](conception-µS-Utilisateurs)
+    - [Comptes](conception-µS-Comptes)
+    - [Opérations](conception-µS-Operations)
