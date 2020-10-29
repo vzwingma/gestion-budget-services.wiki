@@ -10,4 +10,4 @@
 
 ## C3 - Composant "Opérations"
 
-![Diagramme C3](https://github.com/vzwingma/gestion-budget-communs/wiki/schemas/C3_ms_operations/C3_microservice_operations.png)
+![Diagramme C3](https://github.com/vzwingma/gestion-budget-communs/wiki/schemas/C3_ms_budgets/C3_microservice_operations.png)
