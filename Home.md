@@ -1,14 +1,13 @@
 ## Modules 
 
 L'application est partagée en 3 parties : 
-- [Communs](https://github.com/vzwingma/gestion-budget-communs)
-    - Wiki : [ici](https://github.com/vzwingma/gestion-budget-communs/wiki)
 - [IHM](https://github.com/vzwingma/gestion-budget-ihm)
     - Wiki : [ici](https://github.com/vzwingma/gestion-budget-ihm/wiki)
-- Services
+- [Services](https://github.com/vzwingma/gestion-budget-services)
+    - Wiki : [ici](https://github.com/vzwingma/gestion-budget-services/wiki)
 
 ## Historique d'architecture
-- [Evolution de la solution](https://github.com/vzwingma/gestion-budget-communs/wiki/Historique-de-l'Architecture)
+- [Evolution de la solution](https://github.com/vzwingma/gestion-budget-ihm/wiki/Historique-de-l'Architecture)
 
 ## Conception des microservices
 - [Conception Globale](conception-globale)
