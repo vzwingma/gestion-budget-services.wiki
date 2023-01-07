@@ -2,8 +2,8 @@
 
 ## C1 - Contexte
 
-![Diagramme C1](https://github.com/vzwingma/gestion-budget-communs/wiki/schemas/C1/C1.png)
+![Diagramme C1](https://github.com/vzwingma/gestion-budget-ihm/wiki/schemas/C1/C1.png)
 
 ## C2 - Conteneurs "Application Budgets"
 
-![Diagramme C2](https://github.com/vzwingma/gestion-budget-communs/wiki/schemas/C2/C2_budget.png)
+![Diagramme C2](https://github.com/vzwingma/gestion-budget-ihm/wiki/schemas/C2/C2_budget.png)
