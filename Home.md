@@ -1,6 +1,6 @@
 ## Modules 
 
-L'application est partagée en 3 parties : 
+L'application est partagée en 2 parties : 
 - [IHM](https://github.com/vzwingma/gestion-budget-ihm)
     - Wiki : [ici](https://github.com/vzwingma/gestion-budget-ihm/wiki)
 - [Services](https://github.com/vzwingma/gestion-budget-services)
